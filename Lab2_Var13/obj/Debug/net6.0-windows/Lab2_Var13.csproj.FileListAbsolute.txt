@@ -1,0 +1,16 @@
+E:\Lab2_Var13\bin\Debug\net6.0-windows\Lab2_Var13.exe
+E:\Lab2_Var13\bin\Debug\net6.0-windows\Lab2_Var13.deps.json
+E:\Lab2_Var13\bin\Debug\net6.0-windows\Lab2_Var13.runtimeconfig.json
+E:\Lab2_Var13\bin\Debug\net6.0-windows\Lab2_Var13.dll
+E:\Lab2_Var13\bin\Debug\net6.0-windows\Lab2_Var13.pdb
+E:\Lab2_Var13\obj\Debug\net6.0-windows\Lab2_Var13.Form1.resources
+E:\Lab2_Var13\obj\Debug\net6.0-windows\Lab2_Var13.csproj.GenerateResource.cache
+E:\Lab2_Var13\obj\Debug\net6.0-windows\Lab2_Var13.GeneratedMSBuildEditorConfig.editorconfig
+E:\Lab2_Var13\obj\Debug\net6.0-windows\Lab2_Var13.AssemblyInfoInputs.cache
+E:\Lab2_Var13\obj\Debug\net6.0-windows\Lab2_Var13.AssemblyInfo.cs
+E:\Lab2_Var13\obj\Debug\net6.0-windows\Lab2_Var13.csproj.CoreCompileInputs.cache
+E:\Lab2_Var13\obj\Debug\net6.0-windows\Lab2_Var13.dll
+E:\Lab2_Var13\obj\Debug\net6.0-windows\refint\Lab2_Var13.dll
+E:\Lab2_Var13\obj\Debug\net6.0-windows\Lab2_Var13.pdb
+E:\Lab2_Var13\obj\Debug\net6.0-windows\Lab2_Var13.genruntimeconfig.cache
+E:\Lab2_Var13\obj\Debug\net6.0-windows\ref\Lab2_Var13.dll
